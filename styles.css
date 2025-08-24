@@ -1,0 +1,84 @@
+/* ====== ESTILO GENERAL ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fdfdfd;
+    color: #333;
+}
+
+/* ====== CABECERA ====== */
+header {
+    background: linear-gradient(135deg, #c19a6b, #ffd700);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+#reloj {
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+/* ====== FORMULARIO ====== */
+section {
+    padding: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #c19a6b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #a67b5b;
+}
+
+/* ====== PRODUCTOS ====== */
+.producto {
+    background: #fff5e6;
+    border: 1px solid #e0c097;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.producto:hover {
+    background: #ffe4b5;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    form {
+        width: 100%;
+    }
+}
